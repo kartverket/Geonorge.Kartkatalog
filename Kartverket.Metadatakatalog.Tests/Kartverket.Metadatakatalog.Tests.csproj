@@ -51,7 +51,7 @@
 	<PackageReference Include="Google.Apis.Auth" Version="1.75.0" />
 	<PackageReference Include="Google.Apis.Core" Version="1.75.0" />
 	<PackageReference Include="Kartverket.Geonorge.Utilities" Version="2.0.0" />
-	<PackageReference Include="log4net" Version="3.3.2" />
+	<PackageReference Include="log4net" Version="3.6.0" />
 	<PackageReference Include="Newtonsoft.Json.Bson" Version="1.0.3" />
 	<PackageReference Include="System.CodeDom" Version="10.0.10" />
 
