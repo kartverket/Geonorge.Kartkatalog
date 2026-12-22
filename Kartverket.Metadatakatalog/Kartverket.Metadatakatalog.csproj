@@ -90,7 +90,7 @@
     <PackageReference Include="jQuery" Version="3.7.1" />
     <PackageReference Include="jQuery.Validation" Version="1.21.0" />
     <PackageReference Include="Kartverket.Geonorge.Utilities" Version="2.0.0" />
-    <PackageReference Include="log4net" Version="3.3.2" />
+    <PackageReference Include="log4net" Version="3.6.0" />
     
     <!-- Remove legacy ASP.NET Web API packages - replaced by ASP.NET Core -->
     <!-- <PackageReference Include="Microsoft.AspNet.Cors" Version="5.2.7" /> -->
